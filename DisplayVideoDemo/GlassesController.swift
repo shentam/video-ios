@@ -113,7 +113,7 @@ final class GlassesController: ObservableObject {
                 try await display.send(
                     FlexBox(direction: .column, spacing: 12) {
                         Text(title, style: .heading)
-                        Text(body, style: .body, wrap: true)
+                        Text(body, style: .body)
                     }.padding(24)
                 )
             } catch { self.error = error.localizedDescription }

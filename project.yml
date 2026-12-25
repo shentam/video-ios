@@ -12,8 +12,6 @@ targets:
     type: application
     platform: iOS
     sources: [DisplayVideoDemo]
-    info:
-      path: DisplayVideoDemo/Info.plist
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.example.displayvideodemo

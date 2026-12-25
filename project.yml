@@ -14,8 +14,6 @@ targets:
     sources: [DisplayVideoDemo]
     info:
       path: DisplayVideoDemo/Info.plist
-    entitlements:
-      path: DisplayVideoDemo/DisplayVideoDemo.entitlements
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.example.displayvideodemo
